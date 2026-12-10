@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token Radar — pre-token protocols ranked by expected value</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <div class="mark" aria-hidden="true"></div>
+    <div>
+      <h1>Token Radar</h1>
+      <p class="sub">Pre-token protocols ranked by <strong>expected value</strong> = fitted launch value &times; launch odds.
+      Every number is fitted at runtime from the sealed snapshot — no hardcoded names, no live feed.</p>
+    </div>
+  </div>
+  <div class="snap" id="snapBox"></div>
+</header>
+
+<section class="strip" id="integrity" aria-label="Integrity checks"></section>
+
+<main>
+  <section class="panel" id="boardPanel">
+    <div class="panelHead">
+      <h2 id="boardTitle">The board</h2>
+      <div class="tools">
+        <input id="q" type="search" placeholder="Search name or category" aria-label="Search">
+        <select id="catSel" aria-label="Category"></select>
+        <label class="chk"><input type="checkbox" id="watchOnly"> Watchlist only</label>
+        <label class="chk"><input type="checkbox" id="giantOnly"> Giants</label>
+        <button class="ghost" id="csvBtn" type="button">Export CSV</button>
+      </div>
+    </div>
+    <p class="note" id="boardNote"></p>
+    <div class="tableWrap">
+      <table id="board">
+        <thead><tr>
+          <th data-k="rank">#</th><th data-k="name">Protocol</th><th data-k="cat">Category</th>
+          <th data-k="tvl" class="num">TVL</th><th data-k="chg" class="num">7d</th>
+          <th data-k="launch" class="num">Launch value</th><th data-k="odds" class="num">Odds / yr</th>
+          <th data-k="ev" class="num">Expected value</th><th data-k="range">Rank range*</th>
+          <th></th>
+        </tr></thead>
+        <tbody id="tbody"></tbody>
+      </table>
+    </div>
+    <p class="note">* Rank range across four refits (split-half peers, newer-cohort peers, split-half odds).
+    A wide range means the rank is an artefact of one fit — farm the narrow ones first. Click a row for the full breakdown.</p>
+  </section>
+
+  <section class="panel" id="labPanel">
+    <div class="panelHead">
+      <h2>Model lab — fitted, tested, and allowed to fail</h2>
+      <button class="ghost" id="labToggle" type="button">Collapse</button>
+    </div>
+    <div id="labBody"></div>
+  </section>
+
+  <section class="panel" id="giantsPanel">
+    <h2>Giants lane — read before farming</h2>
+    <p class="note" id="giantsNote"></p>
+    <div class="giants" id="giants"></div>
+  </section>
+
+  <section class="panel" id="comparePanel" hidden>
+    <div class="panelHead"><h2>Compare</h2><button class="ghost" id="compareClear" type="button">Clear tray</button></div>
+    <div class="compare" id="compare"></div>
+  </section>
+
+  <section class="panel" id="lanesPanel">
+    <h2>Every protocol accounted for</h2>
+    <div id="lanes"></div>
+  </section>
+
+  <footer class="foot" id="foot"></footer>
+</main>
+
+<div class="drawerWrap" id="drawerWrap" hidden>
+  <div class="scrim" id="scrim"></div>
+  <aside class="drawer" id="drawer" aria-label="Protocol detail"></aside>
+</div>
+
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
