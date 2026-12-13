@@ -1,4 +1,4 @@
-# Token Radar — expected value, fitted and tested held-out twice
+# Token Radar — expected value, fitted, tested held-out, bootstrap-ranked
 
 [![make.fun · token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
 [![rank](https://make.fun/badge/token-radar-01/ChelLenk/token-radar/rank.svg)](https://make.fun/bounty/token-radar-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
@@ -29,9 +29,15 @@ screenshots and `dossier.json`.
 - **Farm plans** — 8 costed steps per row (deposit tier, gas, weekly action,
   hold window, exit rule) with a break-even airdrop share and a FARM/WAIT
   verdict that recomputes under what-if sliders.
+- **Bootstrap rank ranges** — 64 seeded refits with the peer set resampled;
+  each row shows its 10th–90th percentile rank range and median bootstrap
+  rank, so a sturdy rank is visibly different from peer-sample noise.
+- **Factor-by-factor waterfall** — detail view walks TVL × peer multiple ×
+  giant cap × launch odds = expected value, with the arithmetic printed;
+  maturity/growth feed the odds term only, and it says so.
 - **All 758 protocols accounted for** — 198 ranked, 416 live-token,
-  144 excluded with reasons. Integrity strip on the cover recomputes coverage,
-  rank exactness and monotonicity in the page itself.
+  144 excluded with reasons. Integrity strip recomputes coverage, rank
+  exactness and monotonicity in the page itself.
 
 Data is the sealed 2026-11-14 snapshot — a frozen photograph, not a live feed.
 
