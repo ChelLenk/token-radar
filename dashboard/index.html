@@ -18,9 +18,7 @@
   </div>
   <div class="snap" id="snapBox"></div>
 </header>
-
 <section class="strip" id="integrity" aria-label="Integrity checks"></section>
-
 <main>
   <section class="panel" id="boardPanel">
     <div class="panelHead">
@@ -46,10 +44,10 @@
         <tbody id="tbody"></tbody>
       </table>
     </div>
-    <p class="note">* Rank range across four refits (split-half peers, newer-cohort peers, split-half odds).
-    A wide range means the rank is an artefact of one fit — farm the narrow ones first. Click a row for the full breakdown.</p>
+    <p class="note">* Bootstrap rank range: 10th–90th percentile across 64 refits with the peer set resampled
+    (seeded, deterministic). A wide range means the rank is peer-sample noise — farm the narrow ones first.
+    Click a row for the factor-by-factor waterfall.</p>
   </section>
-
   <section class="panel" id="labPanel">
     <div class="panelHead">
       <h2>Model lab — fitted, tested, and allowed to fail</h2>
@@ -57,31 +55,25 @@
     </div>
     <div id="labBody"></div>
   </section>
-
   <section class="panel" id="giantsPanel">
     <h2>Giants lane — read before farming</h2>
     <p class="note" id="giantsNote"></p>
     <div class="giants" id="giants"></div>
   </section>
-
   <section class="panel" id="comparePanel" hidden>
     <div class="panelHead"><h2>Compare</h2><button class="ghost" id="compareClear" type="button">Clear tray</button></div>
     <div class="compare" id="compare"></div>
   </section>
-
   <section class="panel" id="lanesPanel">
     <h2>Every protocol accounted for</h2>
     <div id="lanes"></div>
   </section>
-
   <footer class="foot" id="foot"></footer>
 </main>
-
 <div class="drawerWrap" id="drawerWrap" hidden>
   <div class="scrim" id="scrim"></div>
   <aside class="drawer" id="drawer" aria-label="Protocol detail"></aside>
 </div>
-
 <script src="../data.js"></script>
 <script src="app.js"></script>
 </body>
